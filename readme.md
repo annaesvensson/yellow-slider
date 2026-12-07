@@ -1,6 +1,6 @@
 # Slider 1.0.2
 
-Image gallery with slider. Developed by Anna Svensson.
+Image gallery with slider. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
